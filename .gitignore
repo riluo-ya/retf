@@ -1,0 +1,23 @@
+# 编译产物（install.sh 在本地生成）
+scsi_dump
+compile.log
+
+# 运行时配置与状态（main.sh 生成）
+retf.conf
+
+# 恢复出来的照片 / 临时镜像 / 扫描进度（都在 HOME 下，这里只是兜底）
+recovered/
+recovered_已整理/
+retf_tmp/
+segtmp/
+seg_*.img
+scan_state
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.vscode/
+.DS_Store
+*.swp
